@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Left Ear -->
+    <path
+        android:fillColor="#FFE4A1"
+        android:pathData="M32,45 L25,25 L47,38 Z" />
+    <path
+        android:fillColor="#FFFFD2"
+        android:pathData="M34,42 L28,27 L44,37 Z" />
+
+    <!-- Right Ear -->
+    <path
+        android:fillColor="#FFE4A1"
+        android:pathData="M76,45 L83,25 L61,38 Z" />
+    <path
+        android:fillColor="#FFFFD2"
+        android:pathData="M74,42 L80,27 L64,37 Z" />
+
+    <!-- Main Cat Head -->
+    <path
+        android:fillColor="#FFE4A1"
+        android:pathData="M54,76 C38,76 28,68 28,52 C28,36 38,32 54,32 C70,32 80,36 80,52 C80,68 70,76 54,76 Z" />
+
+    <!-- Inner Face details -->
+    <path
+        android:fillColor="#FFFFD2"
+        android:pathData="M54,73 C42,73 34,67 34,54 C34,45 42,35 54,35 C66,35 74,45 74,54 C74,67 66,73 54,73 Z" />
+
+    <!-- Eyes -->
+    <path
+        android:fillColor="#FF2E3440"
+        android:pathData="M43,50 A1.5,1.5 0 1,1 40,50 A1.5,1.5 0 1,1 43,50 Z" />
+    <path
+        android:fillColor="#FF2E3440"
+        android:pathData="M68,50 A1.5,1.5 0 1,1 65,50 A1.5,1.5 0 1,1 68,50 Z" />
+
+    <!-- Cute Blush Cheeks -->
+    <path
+        android:fillColor="#FFFAA0A0"
+        android:pathData="M34,56 A3,2 0 1,1 28,56 A3,2 0 1,1 34,56 Z" />
+    <path
+        android:fillColor="#FFFAA0A0"
+        android:pathData="M80,56 A3,2 0 1,1 74,56 A3,2 0 1,1 80,56 Z" />
+
+    <!-- Nose / Mouth -->
+    <path
+        android:fillColor="#FF2E3440"
+        android:pathData="M54,54 L52,52 L56,52 Z" />
+    <path
+        android:strokeColor="#FF2E3440"
+        android:strokeWidth="1.2"
+        android:strokeLineCap="round"
+        android:pathData="M54,54 C53.5,56 52,56 52,54.5 M54,54 C54.5,56 56,56 56,54.5" />
+
+    <!-- Whiskers -->
+    <path
+        android:strokeColor="#FF2E3440"
+        android:strokeWidth="1.2"
+        android:strokeLineCap="round"
+        android:pathData="M24,52 L14,50 M24,56 L12,56 M24,60 L14,62" />
+    <path
+        android:strokeColor="#FF2E3440"
+        android:strokeWidth="1.2"
+        android:strokeLineCap="round"
+        android:pathData="M84,52 L94,50 M84,56 L96,56 M84,60 L94,62" />
+
+    <!-- Golden Coin on collar -->
+    <path
+        android:fillColor="#FFF5B041"
+        android:strokeColor="#FFD35400"
+        android:strokeWidth="1"
+        android:pathData="M54,80 A10,10 0 1,1 34,80 A10,10 0 1,1 54,80 Z" />
+    <path
+        android:fillColor="#FFF4D03F"
+        android:pathData="M54,80 A7.5,7.5 0 1,1 39,80 A7.5,7.5 0 1,1 54,80 Z" />
+    <!-- Dollar / Currency Symbol -->
+    <path
+        android:strokeColor="#FFD35400"
+        android:strokeWidth="1.2"
+        android:strokeLineCap="round"
+        android:pathData="M54,77 L54,83 M52,78.5 C52.5,77.5 55.5,77.5 54,79.5 C52.5,81.5 55.5,81.5 54,82.5" />
+
+</vector>

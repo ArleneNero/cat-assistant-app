@@ -1,0 +1,6 @@
+{
+  "name": "Cat Assistant",
+  "description": "Cat Assistant is a personal finance tracker with an Indonesian cat AI persona.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
